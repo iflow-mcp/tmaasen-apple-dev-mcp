@@ -1,11 +1,11 @@
 {
-  "name": "apple-dev-mcp",
+  "name": "@iflow-mcp/tmaasen-apple-dev-mcp",
   "version": "2.1.9",
   "description": "Complete Apple development guidance: Human Interface Guidelines (design) + Technical Documentation for iOS, macOS, watchOS, tvOS, and visionOS",
   "main": "dist/server.js",
   "type": "module",
   "bin": {
-    "apple-dev-mcp": "dist/server.js"
+    "iflow-mcp-tmaasen-apple-dev-mcp": "dist/server.js"
   },
   "scripts": {
     "build": "tsc",
